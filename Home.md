@@ -1,1 +1,0 @@
-Welcome to the lammermann.github.com wiki!
