@@ -20,3 +20,4 @@ Ein Tiling-Manager für die Konsole.
 
 = Utilities
 * http://sourceforge.net/projects/bashmount[bashmount]
+* http://software.schmorp.de/pkg/rxvt-unicode.html[urxvt]
