@@ -5,6 +5,10 @@ Hier ist eine Liste meiner bevorzugten Programme, samt einer Kurzbeschreibung un
 
 * http://lammermann.github.com/tags.html#vim[vim]
 
+*Dateimanger*:
+
+* http://github.com/lammermann/lammermann.github.com/wiki/ranger[ranger]
+
 *Fenstermanager*:
 
 * http://awesome.naquadah.org[awesome]
