@@ -21,5 +21,5 @@ Ein Tiling-Manager für die Konsole.
 * http://github.com/lammermann/lammermann.github.com/wiki/git[git]
 
 = Utilities
-* http://sourceforge.net/projects/bashmount[bashmount]
+* http://github.com/lammermann/lammermann.github.com/wiki/bashmount[bashmount]
 * http://software.schmorp.de/pkg/rxvt-unicode.html[urxvt]
