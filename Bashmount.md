@@ -1,0 +1,3 @@
+# Bashmount
+
+[Bashmount](http://sourceforge.net/projects/bashmount) ist eine kleine Anwendung welche alle verfügbaren Speichermedien anzeigt und die Möglichkeit bietet sie ein- bzw. auszuhängen. Es arbeitet mit einer [curses](http://www.gnu.org/software/ncurses/) Oberfläche und ist dementsprechend nicht auf eine grafische Oberfläche angewiesen. Es bietet sehr mächtige Konfigurationsmöglichkeiten. Eine Beispielkonfiguration ist in meinen [dotfiles](https://github.com/lammermann/dotfiles/blob/master/bashmount/config).
