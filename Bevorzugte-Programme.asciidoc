@@ -3,7 +3,7 @@ Hier ist eine Liste meiner bevorzugten Programme, samt einer Kurzbeschreibung un
 = Allgemein Verwendbar
 *Texteditor*:
 
-* http://lammermann.github.com/tags.html#vim[vim]
+* http://lammermann.github.com/tags.html#vim[vim/neovim]
 
 *Dateimanger*:
 
@@ -20,9 +20,13 @@ Ein Tiling-Manager für die Konsole.
 
 *Email-Client*:
 
+* "all mail clients suck" bisher habe ich da leider keine Ausnahme finden können
+
 = Programmierung
 
 * http://github.com/lammermann/lammermann.github.com/wiki/git[git]
+* https://premake.github.io[premake]
+* http://www.juce.com[JUCE] (Kein Programm aber ein echt gutes Framework)
 
 = Utilities
 * http://github.com/lammermann/lammermann.github.com/wiki/bashmount[bashmount]
