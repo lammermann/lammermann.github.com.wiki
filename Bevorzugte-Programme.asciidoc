@@ -4,6 +4,7 @@ Hier ist eine Liste meiner bevorzugten Programme, samt einer Kurzbeschreibung un
 *Texteditor*:
 
 * http://lammermann.github.com/tags.html#vim[vim/neovim]
+* http://github.com/martanne/vis[vis]
 
 *Dateimanger*:
 
@@ -11,7 +12,7 @@ Hier ist eine Liste meiner bevorzugten Programme, samt einer Kurzbeschreibung un
 
 *Fenstermanager*:
 
-* http://awesome.naquadah.org[awesome]
+* http://i3wm.org/[i3]
 Ein Tiling-Manager für X-Server.
 * http://tmux.sourceforge.net[tmux]
 Ein Tiling-Manager für die Konsole.
@@ -26,7 +27,10 @@ Ein Tiling-Manager für die Konsole.
 
 * http://github.com/lammermann/lammermann.github.com/wiki/git[git]
 * https://premake.github.io[premake]
-* http://www.juce.com[JUCE] (Kein Programm aber ein echt gutes Framework)
+
+== Frameworks und Bibliotheken
+* http://www.juce.com[JUCE]
+* http://polycode.org[Polycode]
 
 = Utilities
 * http://github.com/lammermann/lammermann.github.com/wiki/bashmount[bashmount]
