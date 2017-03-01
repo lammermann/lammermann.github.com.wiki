@@ -27,10 +27,13 @@ Ein Tiling-Manager für die Konsole.
 
 * http://github.com/lammermann/lammermann.github.com/wiki/git[git]
 * https://premake.github.io[premake]
+* http://buildbot.net[buildbot]
 
 == Frameworks und Bibliotheken
 * http://www.juce.com[JUCE]
 * http://polycode.org[Polycode]
+* http://zeromq.org[ZeroMQ] Kommunikation für verteilte Systeme
+* http://d3js.org[d3]
 
 = Utilities
 * http://github.com/lammermann/lammermann.github.com/wiki/bashmount[bashmount]
